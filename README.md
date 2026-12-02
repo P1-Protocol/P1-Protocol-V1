@@ -76,7 +76,7 @@ Stablecoin payout — no volatility between race day and claim. Base for sub-cen
 
 | Tier | Series Type | Oracle | Status |
 |------|------------|--------|--------|
-| V1 | Sim Racing (iRacing) | iRacing API | 🟡 Testnet |
+| V1 | Sim Racing (iRacing) | iRacing API | 🔵 Planned |
 | V2 | Local / Regional | P1 Dashboard (manual) | 🔵 Planned |
 | V3 | Sanctioned Series | MyLaps timing feed | 🔵 Planned |
 
